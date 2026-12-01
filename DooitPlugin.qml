@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -102,7 +103,7 @@ PluginComponent {
             Item {
                 width: parent.width
                 implicitHeight: getHeight(allToDosModel) + 50
-                DankListView {
+                DListView {
                     anchors.fill: parent
                     model: allToDosModel
                     spacing: 6
